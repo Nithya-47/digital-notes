@@ -1,0 +1,139 @@
+body {
+  background: #c37041;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.notes-container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+h2 {
+  text-align: center;
+  color: #3a3a3a;
+  margin-bottom: 24px;
+}
+
+input[type="text"] {
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+button {
+  padding: 8px 16px;
+  background: #4f46e5;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #3730a3;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #f1f5f9;
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+li strong {
+  color: #1e293b;
+}
+
+li em {
+  color: #64748b;
+  margin-left: 8px;
+  font-size: 14px;
+}
+
+li button {
+  margin-left: 8px;
+  background: #e11d48;
+}
+
+li button:first-of-type {
+  background: #0ea5e9;
+}
+
+li button:hover {
+  opacity: 0.85;
+}
+/* ...existing code... */
+
+.notes-container {
+  max-width: 500px;
+  width: 95%;
+  margin: 40px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+input[type="text"] {
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 8px;
+}
+
+.note-inputs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.note-inputs input[type="text"] {
+  flex: 2 1 60%;
+  min-width: 120px;
+}
+
+.note-inputs input[type="text"]:last-child {
+  flex: 1 1 25%;
+  min-width: 80px;
+}
+
+.note-inputs button {
+  flex: 0 1 auto;
+}
+
+@media (max-width: 600px) {
+  .notes-container {
+    padding: 12px;
+    max-width: 100%;
+  }
+  .note-inputs {
+    flex-direction: column;
+    gap: 6px;
+  }
+  li {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 8px 8px;
+  }
+  li button {
+    margin-left: 0;
+    margin-top: 6px;
+  }
+}
+
